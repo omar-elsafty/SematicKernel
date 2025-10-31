@@ -1,0 +1,84 @@
+# Build outputs
+bin/
+obj/
+[Bb]uild[Ll]og.*
+*.deps.json
+*.runtimeconfig.json
+project.assets.json
+*.csproj.nuget.*
+*.csproj.EntityFrameworkCore.targets
+*.cache
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Logs
+logs/
+*.log
+*.tlog
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Transient files
+*.tmp
+*.temp
+
+# OS files
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Azure publish profiles
+PublishProfiles/
+
+# Env files
+.env
+.env.*
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local app settings (keep production appsettings.json checked in)
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Frontend/node (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Static site outputs (if any)
+wwwroot/dist/
+wwwroot/*.map
+
+
